@@ -7,7 +7,7 @@ with 'await' semantics to deal with inversion of control - otherwise
 known as "callback hell".  It also makes provision for guile-3.0's
 suspendable ports.
 
-The guile-a-sync2 library is provided in seven modules:
+The guile-a-sync3 library is provided in seven modules:
 * [[(a-sync coroutines)|coroutines]] - provides coroutines for await semantics on asynchronous events
 * [[(a-sync event-loop)|event loop]] - provides an event loop for asynchronous events
 * [[(a-sync await-ports)|await ports]] - provides procedures for suspendable ports
