@@ -365,7 +365,7 @@ which could be subject to throttling (see the documentation for the
 make-event-loop procedure for further information).
 
 Exceptions may propagate out of this procedure if they arise while
-setting up, which shouldn't happen unless the thread loop given by the
+setting up, which shouldn't happen unless the thread pool given by the
 'pool' argument has been closed (in which case a compound
 &thread-pool-error exception, also incorporating &origin and &message
 objects, will arise), the thread pool tries to start an additional
