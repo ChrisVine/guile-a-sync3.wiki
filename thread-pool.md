@@ -285,11 +285,13 @@ event loop) before invoking this procedure.
 If the optional 'handler' argument is provided, then that handler will
 run if 'thunk' throws, and the return value of the handler would
 become the return value of this procedure; otherwise the program will
-terminate if an unhandled exception propagates out of 'thunk'.  Note
-that unlike a handler passed to the thread-pool-add!  procedure,
-'handler' will run in the event loop thread and not in a thread pool
-thread.  Exceptions thrown by the handler procedure will propagate out
-of event-loop-run! for the 'loop' event loop.
+terminate if an unhandled exception propagates out of 'thunk'.
+'handler' should take a single argument, which will be the thrown
+exception object.  Note that unlike a handler passed to the
+thread-pool-add!  procedure, 'handler' will run in the event loop
+thread and not in a thread pool thread.  Exceptions thrown by the
+handler procedure will propagate out of event-loop-run! for the 'loop'
+event loop.
 
 This procedure calls 'await' and must (like the a-sync procedure) be
 called in the same thread as that in which the 'loop' or default event
@@ -345,14 +347,16 @@ on the default event loop) before invoking this procedure.
 If the optional 'handler' argument is provided, then that handler will
 run if 'generator' throws an exception; otherwise the program will
 terminate if an unhandled exception propagates out of 'generator'.
-Note that unlike a handler passed to the thread-pool-add! procedure,
-'handler' will run in the event loop thread and not in a thread pool
-thread.  This procedure will return \#f if the generator completes
-normally, or 'guile-a-sync-thread-error if the generator throws an
-exception and 'handler' is run (the 'guile-a-sync-thread-error symbol
-is reserved to the implementation and should not be yielded by the
-generator).  Exceptions thrown by the handler procedure will propagate
-out of event-loop-run! for the 'loop' event loop.
+'handler' should take a single argument, which will be the thrown
+exception object.  Note that unlike a handler passed to the
+thread-pool-add! procedure, 'handler' will run in the event loop
+thread and not in a thread pool thread.  This procedure will return
+\#f if the generator completes normally, or 'guile-a-sync-thread-error
+if the generator throws an exception and 'handler' is run (the
+'guile-a-sync-thread-error symbol is reserved to the implementation
+and should not be yielded by the generator).  Exceptions thrown by the
+handler procedure will propagate out of event-loop-run! for the 'loop'
+event loop.
 
 This procedure calls 'await' and will return when the generator has
 finished or, if 'handler' is provided, upon the generator raising an
