@@ -329,13 +329,13 @@ Here is an example of the use of await-task-in-thread-pool!:
 The loop argument is optional.  The 'generator' argument is a
 procedure taking one argument, namely a yield argument (see the
 documentation on the make-iterator procedure for further details).
-This await-generator-in-pool procedure will cause 'generator' to run
-as a task in the 'pool' thread pool, and whenever 'generator' yields a
-value this will cause 'proc' to execute in the event loop specified by
-the 'loop' argument, or in the default event loop if no 'loop'
-argument is provided or if #f is provided as the 'loop' argument.
-'proc' should be a procedure taking a single argument, namely the
-value yielded by the generator.
+This await-generator-in-thread-pool! procedure will cause 'generator'
+to run as a task in the 'pool' thread pool, and whenever 'generator'
+yields a value this will cause 'proc' to execute in the event loop
+specified by the 'loop' argument, or in the default event loop if no
+'loop' argument is provided or if #f is provided as the 'loop'
+argument.  'proc' should be a procedure taking a single argument,
+namely the value yielded by the generator.
 
 This procedure is intended to be called within a waitable procedure
 invoked by a-sync (which supplies the 'await' and 'resume' arguments).
