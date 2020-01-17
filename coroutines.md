@@ -386,8 +386,9 @@ or this, to loop asynchronously with a series of results:
 ```
 
 The a-sync procedure can be used with any event loop, including the
-glib event loop provided by guile-gnome and so with gtk+ callbacks,
-and with the event loop in the [[(a-sync event-loop)|event loop]] module.
+glib main loop provided by g-golf and guile-gi and so with gtk+
+callbacks, and with the event loop in the
+[[(a-sync event-loop)|event loop]] module.
 
 For a further overview of the operation of 'a-sync', see the
 [[general overview|overview]]
