@@ -17,12 +17,12 @@ The guile-a-sync3 library is provided in seven modules:
 * [[(a-sync compose)|compose]] - provides the compose-a-sync macro interface for a-sync coroutines
 * [[(a-sync meeting)|meeting]] - provides for synchronization between a-sync or compose-a-sync blocks
 * (a-sync g-golf) - provides some convenience await procedures for the glib main loop using g-golf
-  * [[(a-sync g-golf base)|g golf base]]
-  * [[(a-sync g-golf await-ports)|g golf await ports]]
-  * [[(a-sync g-golf meeting)|g golf meeting]]
+  * [[(a-sync g-golf base)|g-golf base]]
+  * [[(a-sync g-golf await-ports)|g-golf await ports]]
+  * [[(a-sync g-golf meeting)|g-golf meeting]]
 * (a-sync guile-gi) - provides some convenience await procedures for the glib main loop using guile-gi
-  * [[(a-sync guile-gi base)|guile gi base]]
-  * [[(a-sync guile-gi await-ports)|guile gi await ports]]
-  * [[(a-sync guile-gi meeting)|guile gi meeting]]
+  * [[(a-sync guile-gi base)|guile-gi base]]
+  * [[(a-sync guile-gi await-ports)|guile-gi await ports]]
+  * [[(a-sync guile-gi meeting)|guile-gi meeting]]
 
 For an overview of the operation of this library, see the [[general overview|overview]]

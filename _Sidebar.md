@@ -13,13 +13,13 @@
 * [[(a-sync compose)|compose]]
 * [[(a-sync meeting)|meeting]] 
 * (a-sync g-golf)
-  * [[(a-sync g-golf base)|g golf base]]
-  * [[(a-sync g-golf await-ports)|g golf await ports]]
-  * [[(a-sync g-golf meeting)|g golf meeting]]
+  * [[(a-sync g-golf base)|g-golf base]]
+  * [[(a-sync g-golf await-ports)|g-golf await ports]]
+  * [[(a-sync g-golf meeting)|g-golf meeting]]
 * (a-sync guile-gi)
-  * [[(a-sync guile-gi base)|guile gi base]]
-  * [[(a-sync guile-gi await-ports)|guile gi await ports]]
-  * [[(a-sync guile-gi meeting)|guile gi meeting]]
+  * [[(a-sync guile-gi base)|guile-gi base]]
+  * [[(a-sync guile-gi await-ports)|guile-gi await ports]]
+  * [[(a-sync guile-gi meeting)|guile-gi meeting]]
 
 **Other:**
 
